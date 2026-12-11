@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Control Meds</string>
+    <string name="title_activity_main">Control Meds</string>
+    <string name="package_name">com.appmedc.controlmeds</string>
+    <string name="custom_url_scheme">com.appmedc.controlmeds</string>
+</resources>
